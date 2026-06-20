@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Cat illustration">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#fed7aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#cbg)"/>
+  <circle cx="58" cy="240" r="46" fill="#ffffff" opacity="0.22"/>
+  <circle cx="345" cy="60" r="38" fill="#ffffff" opacity="0.25"/>
+  <path d="M150 120 L131 62 L190 104 Z" fill="#f0a85a"/>
+  <path d="M153 112 L143 80 L178 102 Z" fill="#f7c39a"/>
+  <path d="M250 120 L269 62 L210 104 Z" fill="#f0a85a"/>
+  <path d="M247 112 L257 80 L222 102 Z" fill="#f7c39a"/>
+  <circle cx="200" cy="168" r="74" fill="#f0a85a"/>
+  <path d="M200 104 v20 M176 116 q6 14 0 26 M224 116 q-6 14 0 26" fill="none" stroke="#d98636" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="173" cy="166" rx="11" ry="15" fill="#ffffff"/>
+  <ellipse cx="227" cy="166" rx="11" ry="15" fill="#ffffff"/>
+  <ellipse cx="173" cy="166" rx="6.5" ry="13" fill="#4a9d5b"/>
+  <ellipse cx="227" cy="166" rx="6.5" ry="13" fill="#4a9d5b"/>
+  <ellipse cx="173" cy="166" rx="2.4" ry="11" fill="#2b2b2b"/>
+  <ellipse cx="227" cy="166" rx="2.4" ry="11" fill="#2b2b2b"/>
+  <path d="M192 190 L208 190 L200 199 Z" fill="#ef7a96"/>
+  <path d="M200 199 v7 M200 206 q-12 9 -22 2 M200 206 q12 9 22 2" fill="none" stroke="#b96a2e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M150 188 h-34 M150 200 h-36 M250 188 h34 M250 200 h36" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+</svg>

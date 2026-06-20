@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Dog illustration">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#dbg)"/>
+  <circle cx="62" cy="58" r="40" fill="#ffffff" opacity="0.25"/>
+  <circle cx="342" cy="252" r="56" fill="#ffffff" opacity="0.2"/>
+  <ellipse cx="138" cy="160" rx="30" ry="60" fill="#c98f5f"/>
+  <ellipse cx="262" cy="160" rx="30" ry="60" fill="#c98f5f"/>
+  <ellipse cx="200" cy="152" rx="84" ry="76" fill="#e8b98f"/>
+  <circle cx="170" cy="140" r="11" fill="#3b2f2a"/>
+  <circle cx="230" cy="140" r="11" fill="#3b2f2a"/>
+  <circle cx="166" cy="136" r="3.5" fill="#ffffff"/>
+  <circle cx="226" cy="136" r="3.5" fill="#ffffff"/>
+  <ellipse cx="200" cy="194" rx="52" ry="40" fill="#f6ddc3"/>
+  <ellipse cx="200" cy="180" rx="16" ry="11" fill="#3b2f2a"/>
+  <path d="M200 191 v12 M200 203 q-16 12 -28 2 M200 203 q16 12 28 2" fill="none" stroke="#3b2f2a" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M191 205 q9 18 18 0 z" fill="#f2849e"/>
+</svg>

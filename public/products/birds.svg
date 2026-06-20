@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Bird illustration">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bbg)"/>
+  <circle cx="330" cy="70" r="42" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="250" r="48" fill="#ffffff" opacity="0.2"/>
+  <path d="M200 248 l-18 44 l18 -10 l18 10 z" fill="#0f766e"/>
+  <ellipse cx="206" cy="186" rx="56" ry="64" fill="#16a3a0"/>
+  <ellipse cx="214" cy="202" rx="32" ry="44" fill="#ffd27a"/>
+  <path d="M172 166 q-26 36 4 80 q26 -16 24 -56 z" fill="#0f8f8c"/>
+  <path d="M190 70 q14 -6 8 16 q-10 4 -8 -16 z" fill="#0f766e"/>
+  <circle cx="190" cy="116" r="46" fill="#1aada9"/>
+  <path d="M168 112 q-28 6 -23 25 q20 5 30 -10 z" fill="#f59e0b"/>
+  <path d="M150 132 q12 8 25 3 q-12 8 -25 -3 z" fill="#d97706"/>
+  <circle cx="188" cy="106" r="7.5" fill="#22302f"/>
+  <circle cx="185.5" cy="103.5" r="2.6" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Small pet illustration">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fde2c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sbg)"/>
+  <circle cx="60" cy="64" r="40" fill="#ffffff" opacity="0.25"/>
+  <circle cx="342" cy="246" r="52" fill="#ffffff" opacity="0.2"/>
+  <circle cx="150" cy="116" r="24" fill="#f0d6a8"/>
+  <circle cx="250" cy="116" r="24" fill="#f0d6a8"/>
+  <circle cx="150" cy="116" r="13" fill="#f3b6ac"/>
+  <circle cx="250" cy="116" r="13" fill="#f3b6ac"/>
+  <ellipse cx="200" cy="182" rx="88" ry="76" fill="#f0d6a8"/>
+  <ellipse cx="151" cy="200" rx="30" ry="26" fill="#fdeccf"/>
+  <ellipse cx="249" cy="200" rx="30" ry="26" fill="#fdeccf"/>
+  <ellipse cx="200" cy="212" rx="48" ry="40" fill="#fff6e6"/>
+  <circle cx="173" cy="166" r="10" fill="#2e2620"/>
+  <circle cx="227" cy="166" r="10" fill="#2e2620"/>
+  <circle cx="170" cy="162.5" r="3.2" fill="#ffffff"/>
+  <circle cx="224" cy="162.5" r="3.2" fill="#ffffff"/>
+  <ellipse cx="200" cy="190" rx="9" ry="6" fill="#d98a86"/>
+  <path d="M200 196 v6 M200 202 q-9 7 -16 1 M200 202 q9 7 16 1" fill="none" stroke="#b8866a" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="176" cy="250" rx="15" ry="9" fill="#fdeccf"/>
+  <ellipse cx="224" cy="250" rx="15" ry="9" fill="#fdeccf"/>
+</svg>
